@@ -49,3 +49,7 @@ Play against the computer, first to 3 points wins.<br>
 ### Tools
 
 [![Skills](https://skillicons.dev/icons?i=java,js,html,css,python,git,supabase,vscode)](https://skillicons.dev)
+
+<img src="assets/languages.svg" alt="Languages in my public repositories" width="480">
+
+<sub>Language card generated daily by a GitHub Action in this repo.</sub>
