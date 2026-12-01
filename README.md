@@ -19,7 +19,7 @@ Scientific calculator that keeps track of units, exact fractions and measurement
 <a href="https://denizsev.github.io/ovid-calculator/">Live</a> · <a href="https://github.com/denizsev/ovid-calculator">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://denizsev.github.io/toDoAppMastering/"><img src="assets/tasks.gif" alt="Tasks: adding and completing a task"></a>
+<a href="https://denizsev.github.io/toDoAppMastering/"><img src="assets/tasks-en.gif" alt="Tasks: adding and completing a task"></a>
 <br><b>Tasks</b><br>
 Touch-first to-do app: no syntax, swipe gestures, data stays in the browser.<br>
 <a href="https://denizsev.github.io/toDoAppMastering/">Live</a> · <a href="https://github.com/denizsev/toDoAppMastering">Code</a>
