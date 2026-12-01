@@ -3,6 +3,6 @@
 @media (prefers-color-scheme:dark){text{fill:#8b949e} .t{fill:#e6edf3} .m{fill:#6e7681}}</style>
 <text class="t" x="16" y="22">Languages in my public repositories</text>
 <clipPath id="r"><rect x="16" y="34" width="448" height="10" rx="5"/></clipPath>
-<g clip-path="url(#r)"><rect x="16.0" y="34" width="260.4" height="10" fill="#f1e05a"/><rect x="276.4" y="34" width="96.6" height="10" fill="#e34c26"/><rect x="373.0" y="34" width="91.0" height="10" fill="#663399"/></g>
-<circle cx="21" cy="66" r="5" fill="#f1e05a"/><text x="32" y="70">JavaScript <tspan class="m">58.1%</tspan></text><circle cx="173" cy="66" r="5" fill="#e34c26"/><text x="184" y="70">HTML <tspan class="m">21.6%</tspan></text><circle cx="325" cy="66" r="5" fill="#663399"/><text x="336" y="70">CSS <tspan class="m">20.3%</tspan></text>
+<g clip-path="url(#r)"><rect x="16.0" y="34" width="257.3" height="10" fill="#f1e05a"/><rect x="273.3" y="34" width="100.8" height="10" fill="#e34c26"/><rect x="374.1" y="34" width="89.9" height="10" fill="#663399"/></g>
+<circle cx="21" cy="66" r="5" fill="#f1e05a"/><text x="32" y="70">JavaScript <tspan class="m">57.4%</tspan></text><circle cx="173" cy="66" r="5" fill="#e34c26"/><text x="184" y="70">HTML <tspan class="m">22.5%</tspan></text><circle cx="325" cy="66" r="5" fill="#663399"/><text x="336" y="70">CSS <tspan class="m">20.1%</tspan></text>
 </svg>
