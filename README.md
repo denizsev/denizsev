@@ -41,6 +41,10 @@ Play against the computer, first to 3 points wins.<br>
 </tr>
 </table>
 
+### Open source
+
+- [TheAlgorithms/Java #7790](https://github.com/TheAlgorithms/Java/pull/7790): added unit tests for `CRC32` (merged, December 2026)
+
 ### Right now
 
 - **Ikinci Beyin**: a study app for students (PWA, Supabase). Private beta, code not public yet.
