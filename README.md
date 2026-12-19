@@ -41,13 +41,20 @@ Play against the computer, first to 3 points wins.<br>
 </tr>
 </table>
 
+### Building now: İkinci Beyin
+
+<a href="https://ikinci-beyin.pages.dev/tanit/"><img src="assets/ikinci-beyin.jpg" alt="İkinci Beyin landing page: task cards for exams, hand-ins and registrations" width="640"></a>
+
+A calm study planner for university students. Enter your courses once; exam and weekly hand-in cards appear on their own, dates come from the university's iCal calendar, and every card says why it is ranked where it is. Installable PWA, works offline, German, English and Turkish. Data stays in the EU (Supabase, Frankfurt).
+
+<a href="https://ikinci-beyin.pages.dev/tanit/">Website</a> · test version, source code private for now
+
 ### Open source
 
-- [TheAlgorithms/Java #7790](https://github.com/TheAlgorithms/Java/pull/7790): added unit tests for `CRC32` (merged, December 2026)
+- [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) (one of the largest algorithm collections on GitHub): unit tests for `CRC32` ([#7790](https://github.com/TheAlgorithms/Java/pull/7790)) and `TrinomialTriangle` ([#7791](https://github.com/TheAlgorithms/Java/pull/7791)), both merged in December 2026
 
 ### Right now
 
-- **Ikinci Beyin**: a study app for students (PWA, Supabase). Private beta, code not public yet.
 - **University**: Programmiergrundlagen (Java), Mathematik 1, KI: Transformer der Informatik.
 
 ### Tools
