@@ -1,6 +1,6 @@
 ## Deniz Sevinc
 
-**CS student at Uni Bremen · building web apps that work offline**
+**CS student @ Uni Bremen · building web apps that work offline**
 
 I study Computer Science (B.Sc.) at the University of Bremen and build offline-capable web apps, from a unit-aware calculator to İkinci Beyin, a study planner PWA.
 
