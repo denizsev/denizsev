@@ -1,6 +1,8 @@
 ## Deniz Sevinc
 
-Computer Science (B.Sc.) at the University of Bremen, first semester. I write Java for university and JavaScript for my own projects, mostly small web apps that keep working without a server.
+**CS student at Uni Bremen · building web apps that work offline**
+
+I study Computer Science (B.Sc.) at the University of Bremen and build offline-capable web apps, from a unit-aware calculator to İkinci Beyin, a study planner PWA.
 
 [![Uni Bremen](https://img.shields.io/badge/Uni_Bremen-Informatik_B.Sc.-005CA9?style=flat-square)](https://www.uni-bremen.de/)
 [![Website](https://img.shields.io/badge/website-denizsev.github.io-1d3a6e?style=flat-square)](https://denizsev.github.io/)
